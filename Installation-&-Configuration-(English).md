@@ -4,8 +4,6 @@ EVCC is provided as binary executable file and docker image. Download the file f
 
     evcc -h
 
-## Installation
-
 Use the following `systemd` unit description to configure EVCC as service (put into `/etc/systemd/system/evcc.service`):
 
     [Unit]
