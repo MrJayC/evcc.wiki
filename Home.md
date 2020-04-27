@@ -19,6 +19,6 @@ We setup a public channel on Telegram for development specific topics:: [Join](h
 
 - Implementation
   - [Charger](Charger)
-  - Meter
-  - Vehicle
-  - Plugins
+  - [Meter](Meter)
+  - [Vehicle](Vehicle)
+  - [Plugins](Plugins)
