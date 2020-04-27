@@ -15,7 +15,7 @@ Wir haben einen öffentlichen Kanal auf Telegram erstellt, wo ihr euch mit ander
 
 ## Developers
 
-We setup a public channel on Telegram for development specific topics:: [Join](https://t.me/evcc_dev)
+We setup a public channel on Telegram for development specific topics: [Join](https://t.me/evcc_dev)
 
 - Implementation
   - [Charger](Charger)
