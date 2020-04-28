@@ -1,5 +1,3 @@
-# Supported Wallbox
-
 ## Overview
 
 This is a list of the currently known supported wallboxes. Below are the setup instructions for hardware and the EVCC configuration settings.
