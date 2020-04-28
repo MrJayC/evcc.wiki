@@ -1,0 +1,43 @@
+## Overview
+
+This is a list of the currently known supported power meter devices. Below are the setup instructions for hardware and the EVCC configuration settings.
+
+- ABB A/B-Series meters
+- Bernecker Engineering MPM3PM meters
+- DZG Metering GmbH DVH4013 meters
+- Inepro Metering Pro 380
+- Janitza B-Series meters
+- Saia Burgess Controls ALE3 meters
+- Eastron SDM630
+- Eastron SDM220
+- Eastron SDM230
+- [SMA Home Manager 2.0](#SMA)
+- [SMA Energy Meter 30](#SMA)
+
+## Device specific setup
+
+### Devices connected via Modbus RTU (Serial)
+
+### Devices connected via Modbus TCP (Ethernet)
+
+### SMA
+
+This covers the device SMA Home Manager 2.0 and SMA Energy Meter 30.
+
+#### EVCC configuration
+
+Example configuration when running as a grid meter:
+
+```yaml
+chargers:
+- name: sma-grid
+  uri: 192.168.1.4 # IP Address of the device
+```
+
+Example configuration when running as a PV meter:
+
+```yaml
+chargers:
+- name: sma-pv
+  uri: 192.168.1.4 # IP Address of the device
+```
