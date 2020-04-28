@@ -15,6 +15,10 @@ To run EVCC you must have:
 - a [supported PV inverter](supported-pv-inverter), or [supported power meter](supported-power-meter) that measures the generated energy by the PV installation
 - a [supported computer](computer-requirements) running EVCC
 
+Optional:
+
+- a [supported Vehicle](supported-vehicle) to get the cars battery current state of charge
+
 ## Getting started
 
 - Install EVCC either [manually](install-manual) or via [Docker](install-docker)
