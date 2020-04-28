@@ -21,8 +21,8 @@ Optional:
 
 ## Getting started
 
-- Install EVCC either [manually](install-manually) or via [Docker](install-docker)
-- [Create and edit the EVCC configuration](configure-manual) to tell EVCC about your setup and how to access it
+- Install EVCC either [manually](install-manually) or via [Docker](install-via-docker)
+- [Create and edit the EVCC configuration](configure-manually) to tell EVCC about your setup and how to access it
 - Open a web browser and access EVCC to start charging
 
 We setup a public channel on Telegram where you can chat with other users and developers: [Join](https://t.me/evcc_user)
