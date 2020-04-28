@@ -21,7 +21,7 @@ Optional:
 
 ## Getting started
 
-- Install EVCC either [manually](install-manual) or via [Docker](install-docker)
+- Install EVCC either [manually](install-manually) or via [Docker](install-docker)
 - [Create and edit the EVCC configuration](configure-manual) to tell EVCC about your setup and how to access it
 - Open a web browser and access EVCC to start charging
 
