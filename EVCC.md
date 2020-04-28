@@ -1,5 +1,3 @@
-# EVCC
-
 ## What is EVCC?
 
 EVCC is an extensible EV Charge Controller with PV integration. It allows you to to charge your car with optimal usage of your self generated power.
