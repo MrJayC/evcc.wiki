@@ -13,6 +13,8 @@ Follow these steps to install the latest version:
   docker run -v $(pwd)/evcc.yaml:/etc/evcc.yaml -p 7070:7070 andig/evcc -h
   ```
 
+  **Note:** On a Linux you might need to add `sudo` before the command!
+
   This installs a Docker container for EVCC and runs it once to show the command options
 - Now you are ready to configure your setup, for that continue to [Configure Manually](Configure-Manually) documentation
 - Once the configuration is done, start the container again by using the following command:
