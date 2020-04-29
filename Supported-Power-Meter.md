@@ -20,11 +20,8 @@ This is a list of the currently known supported power meter devices. Below are t
 
 ### Devices connected via Modbus TCP (Ethernet)
 
-### SMA
+### SMA Home Manager 2.0 and SMA Energy Meter 30
 
-This covers the device SMA Home Manager 2.0 and SMA Energy Meter 30.
-
-#### EVCC configuration
 
 Example configuration when running as a grid meter:
 
@@ -40,4 +37,19 @@ Example configuration when running as a PV meter:
 chargers:
 - name: sma-pv
   uri: 192.168.1.4 # IP Address of the device
+```
+
+### KOSTAL Smart Energy Meter (KSEM)
+
+The KSEM supports the SunSpec ModBus standard:
+
+```yaml
+meters:
+- name: netz
+  type: modbus
+  model: ksem # unknown models will be interpreted as sunspec device
+  uri: ...:502
+  id: 1
+  power: Power
+  energy: Export
 ```
