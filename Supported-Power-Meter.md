@@ -41,7 +41,7 @@ chargers:
   uri: 192.168.1.4 # IP Address of the device
 ```
 
-### KOSTAL Smart Energy Meter (KSEM)
+### KOSTAL Smart Energy Meter (KSEM/TQEM)
 
 The KSEM supports the SunSpec ModBus standard:
 
