@@ -16,10 +16,12 @@ The basic structure has multiple elements:
 You need to define at least:
 
 - 1 `meter` with the name `grid` providing the grid exported energy
-- 1 `meter` with the name `pv` providing the generated PV energy (via a meter or PV inverter device)
 - 1 `meter` with the name `charge` providing the charged energy (via a meter or charger device)
 - 1 `chargers` device allowing to start & stop charging, adjust charging power
 - the `loadpoints` section to reference your devices by their `name` values
+
+Recommended:
+- 1 `meter` with the name `pv` providing the generated PV energy (via a meter or PV inverter device)
 
 To setup your configuration:
 
