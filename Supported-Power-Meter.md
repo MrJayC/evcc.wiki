@@ -3,15 +3,16 @@
 This is a list of the currently known supported power meter devices. Below are the setup instructions for hardware and the EVCC configuration settings.
 
 - All meters supported by [MBMD](https://github.com/volkszaehler/mbmd):
-  - ABB A/B-Series meters
-  - Bernecker Engineering MPM3PM meters
-  - DZG Metering GmbH DVH4013 meters
-  - Inepro Metering Pro 380
-  - Janitza B-Series meters
-  - Saia Burgess Controls ALE3 meters
-  - Eastron SDM630
-  - Eastron SDM220
-  - Eastron SDM230
+  - ABB A/B-Series meters (`model: abb`)
+  - Bernecker Engineering MPM3PM meters (`model: mpm`)
+  - DZG Metering GmbH DVH4013 meters (`model: dzg`)
+  - Inepro Metering Pro 380 (`model: inepro`)
+  - Janitza B-Series meters (`model: janitza`)
+  - Saia Burgess Controls ALE3 meters (`model: saia`)
+  - Eastron SDM630 (`model: sdm`)
+  - Eastron SDM220 (`model: sdm220`)
+  - Eastron SDM230 (`model: sdm230`)
+  - Any SunSpec grid inverter with connected power meter (`model: sunspec`)
 - [SMA Home Manager 2.0](#SMA)
 - [SMA Energy Meter 30](#SMA)
 
