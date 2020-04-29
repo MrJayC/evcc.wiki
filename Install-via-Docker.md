@@ -23,6 +23,8 @@ Follow these steps to install the latest version:
   docker run -v $(pwd)/evcc.yaml:/etc/evcc.yaml -p 7070:7070 andig/evcc
   ```
 
+  **Note:** On a Linux you might need to add `sudo` before the command!
+
 - Now open your web browser at [http://127.0.0.1:7070/](http://127.0.0.1:7070/)
 
   **Note:** Replace `127.0.0.1` with the IP of the computer if it is not identical to the one where you run the browser)
