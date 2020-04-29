@@ -25,4 +25,4 @@ Optional:
 - [Create and edit the EVCC configuration](configure-manually) to tell EVCC about your setup and how to access it
 - Open a web browser and access EVCC to start charging
 
-We setup a public channel on Telegram where you can chat with other users and developers: [Join](https://t.me/evcc_user)
+We setup a Slack Workspace where you can chat with other users and developers: [Join](https://join.slack.com/t/evccgroup/shared_invite/zt-dwrjvn3p-45tR~StFP82aoNDTU1Ofsg)
