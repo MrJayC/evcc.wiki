@@ -11,8 +11,7 @@ EVCC runs on a computer connected to your local network and with access to the s
 To run EVCC you must have:
 
 - a [supported Wallbox](supported-wallbox)
-- a [supported power meter](supported-power-meter) as a Grid meter
-- a [supported PV inverter](supported-pv-inverter), or [supported power meter](supported-power-meter) that measures the generated energy by the PV installation
+- a [supported power meter](supported-power-meter) as a Grid meter, or a [supported PV inverter](supported-pv-inverter), or [supported power meter](supported-power-meter) that measures the generated energy by the PV installation. 
 - a [supported computer](computer-requirements) running EVCC
 
 Optional:
