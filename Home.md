@@ -12,6 +12,7 @@ To run EVCC you must have:
 
 - a [supported Wallbox](supported-wallbox)
 - a [supported power meter](supported-power-meter) as a Grid meter, or a [supported PV inverter](supported-pv-inverter), or [supported power meter](supported-power-meter) that measures the generated energy by the PV installation. 
+- optionally: a [supported Battery inverter](supported-battery-inverter)
 - a [supported computer](computer-requirements) running EVCC
 
 Optional:
