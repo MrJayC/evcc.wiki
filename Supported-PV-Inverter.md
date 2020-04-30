@@ -21,4 +21,5 @@ meters:
   model: kostal
   uri: 192.168.0.1:1502
   id: 71
+  power: Power
 ```
