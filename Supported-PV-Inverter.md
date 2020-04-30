@@ -15,7 +15,6 @@ This is a list of the currently known supported PV inverter devices. Below are t
 Example configuration:
 
 ```yaml
-chargers:
 meters:
 - name: kostal-pv
   type: modbus
