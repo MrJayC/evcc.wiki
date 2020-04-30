@@ -12,6 +12,7 @@
 * [[Wallbox|Supported Wallbox]]
 * [[Power Meter|Supported Power Meter]]
 * [[PV Inverter|Supported PV Inverter]]
+* [[Battery Inverter|Supported Battery Inverter]]
 * [[EV Manufacturer|Supported Vehicle]]
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
