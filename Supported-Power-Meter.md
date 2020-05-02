@@ -55,3 +55,20 @@ meters:
   power: Power
   energy: Export
 ```
+
+
+### vzlogger (included in volkszaehler.org)
+
+Values can be read from vzlogger with http. Virtual channels are supported and can be used to sustract channels for import and export. The values are read from vzlogger, middleware is not needed.
+
+```yaml
+meters:
+- name: grid
+  type: default
+  power:
+    type: http
+    uri: http://volkszaehler/api/data/<uuid>.json?from=now
+    jq: .data.tuples[0][1] # parse response json
+```
+
+Settings can be tested with `curl -s http://volkszaehler/api/data/<uuid>.json?from=now | jq .data.tuples[0][1]`
