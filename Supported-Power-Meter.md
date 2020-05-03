@@ -71,4 +71,21 @@ meters:
     jq: .data.tuples[0][1] # parse response json
 ```
 
-Settings can be tested with `curl -s http://volkszaehler/api/data/<uuid>.json?from=now | jq .data.tuples[0][1]`
+or for separated import and export channels
+
+```yaml
+- name: grid
+  type: default
+  power:
+    type: calc
+    add:
+      - type: http
+        uri: http://volkszaehler/api/data/<uuid>.json?from=now # import channel
+        jq: .data.tuples[0][1] # parse response json
+      - type: http
+        uri: http://volkszaehler/api/data/<uuid>.json?from=now # export channel
+        jq: .data.tuples[0][1] # parse response json
+        scale: -1 # export must result in negative values
+```
+
+Replace <uuid> with your uuid. Settings can be tested with `curl -s http://volkszaehler/api/data/<uuid>.json?from=now | jq .data.tuples[0][1]`
