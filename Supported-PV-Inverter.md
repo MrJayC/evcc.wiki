@@ -15,7 +15,7 @@ Current Modbus/TCP documentation can be found inside german E3/DC portal. Enable
 Example configuration when running as a PV meter:
 
 ```yaml
-chargers:
+meters:
 - name: e3dc-pv
   type: default
   power:
