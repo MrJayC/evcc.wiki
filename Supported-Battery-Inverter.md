@@ -1,5 +1,7 @@
 Any type of battery inverter is supported if it conforms to the SunSpec ModBus specification:
 
+## SunSpec-kompatibel, z.B. Sunny Island
+
 ```yaml
 meters:
 - name: battery
