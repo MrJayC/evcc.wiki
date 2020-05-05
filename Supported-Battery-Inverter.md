@@ -26,7 +26,7 @@ meters:
     scale: -1 # reverse direction, because the battery meter is expected to deliver negative values when charging and positive values when discharging.
 ```
 
-## SunSpec-kompatibel, z.B. Sunny Island
+### SunSpec-kompatibel, z.B. Sunny Island
 
 ```yaml
 meters:
