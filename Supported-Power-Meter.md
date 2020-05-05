@@ -29,7 +29,7 @@ Current Modbus/TCP documentation can be found inside german E3/DC portal. Enable
 Example configuration when running as a grid meter:
 
 ```yaml
-chargers:
+meters:
 - name: e3dc-grid
   type: default
   power:
@@ -46,7 +46,7 @@ chargers:
 Example configuration when running as a charge meter, if you are using the original E3/DC wallbox connected to an E3/DC S10 (not tested):
 
 ```yaml
-chargers:
+meters:
 - name: e3dc-charge
   type: default
   power:
