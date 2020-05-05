@@ -22,23 +22,60 @@ This is a list of the currently known supported power meter devices. Below are t
 
 ### Devices connected via Modbus TCP (Ethernet)
 
-### SMA Home Manager 2.0 and SMA Energy Meter 30
+### E3/DC using Modbus/TCP E3/DC Simple-Mode
 
+Current Modbus/TCP documentation can be found inside german E3/DC portal. Enable Modbus/TCP and select E3DC instead of SunSpec as desired protocol. All registers must be decremented by 1 to work.
 
 Example configuration when running as a grid meter:
 
 ```yaml
 chargers:
-- name: sma-grid
-  uri: 192.168.1.4 # IP Address of the device
+- name: e3dc-grid
+  type: default
+  power:
+    type: modbus
+    uri: 192.0.2.1:502 # IP address of E3/DC device, configured port (default is 502)
+    id: 1 # Configured Modbus Device ID ("Gerät")
+    register: # manual register configuration
+      address: 40073 # (40074 - 1) "Leistung am Netzübergabepunkt in Watt (negative Werte = Einspeisung)"
+      length: 2
+      type: holding
+      decode: int32s 
 ```
 
 Example configuration when running as a PV meter:
 
 ```yaml
 chargers:
-- name: sma-pv
-  uri: 192.168.1.4 # IP Address of the device
+- name: e3dc-pv
+  type: default
+  power:
+    type: modbus
+    uri: 192.0.2.1:502 # IP address of E3/DC device, configured port (default is 502)
+    id: 1 # Configured Modbus Device ID ("Gerät")
+    register: # manual register configuration
+      address: 40067 # (40068 - 1) "Photovoltaik-Leistung in Watt"
+      length: 2
+      type: holding
+      decode: int32s
+    scale: -1 # reverse direction, because the pv meter is expected to deliver negative values for export and should not return positive values.
+```
+
+Example configuration when running as a charge meter, if you are using the original E3/DC wallbox connected to an E3/DC S10 (not tested):
+
+```yaml
+chargers:
+- name: e3dc-charge
+  type: default
+  power:
+    type: modbus
+    uri: 192.0.2.1:502 # IP address of E3/DC device, configured port (default is 502)
+    id: 1 # Configured Modbus Device ID ("Gerät")
+    register: # manual register configuration
+      address: 40077 # (40078 - 1) "Leistung der Wallbox in Watt"
+      length: 2
+      type: holding
+      decode: int32s
 ```
 
 ### KOSTAL Smart Energy Meter (KSEM/TQEM)
@@ -56,6 +93,23 @@ meters:
   energy: Export
 ```
 
+### SMA Home Manager 2.0 and SMA Energy Meter 30
+
+Example configuration when running as a grid meter:
+
+```yaml
+chargers:
+- name: sma-grid
+  uri: 192.168.1.4 # IP Address of the device
+```
+
+Example configuration when running as a PV meter:
+
+```yaml
+chargers:
+- name: sma-pv
+  uri: 192.168.1.4 # IP Address of the device
+```
 
 ### vzlogger (included in volkszaehler.org)
 
