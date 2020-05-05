@@ -43,24 +43,6 @@ chargers:
       decode: int32s 
 ```
 
-Example configuration when running as a PV meter:
-
-```yaml
-chargers:
-- name: e3dc-pv
-  type: default
-  power:
-    type: modbus
-    uri: 192.0.2.1:502 # IP address of E3/DC device, configured port (default is 502)
-    id: 1 # Configured Modbus Device ID ("Gerät")
-    register: # manual register configuration
-      address: 40067 # (40068 - 1) "Photovoltaik-Leistung in Watt"
-      length: 2
-      type: holding
-      decode: int32s
-    scale: -1 # reverse direction, because the pv meter is expected to deliver negative values for export and should not return positive values.
-```
-
 Example configuration when running as a charge meter, if you are using the original E3/DC wallbox connected to an E3/DC S10 (not tested):
 
 ```yaml
