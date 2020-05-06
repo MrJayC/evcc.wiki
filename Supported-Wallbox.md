@@ -43,6 +43,7 @@ Example configuration:
 ```yaml
 chargers:
 - name: wallbe
+  type: wallbe
   uri: 192.168.0.8:502
 ```
 
@@ -55,6 +56,7 @@ Example configuration:
 ```yaml
 chargers:
 - name: wallbe
+  type: wallbe
   legacy: true
 ```
 
@@ -67,6 +69,7 @@ Example configuration:
 ```yaml
 chargers:
 - name: openwb
+  type: openwb
   status:
     # with openWB, charging status (A..F) this is split between "plugged" and "charging"
     # the openwb type combines both into status (charging=C, plugged=B, otherwise=A)
@@ -90,7 +93,7 @@ chargers:
     topic: openWB/set/lp1/DirectChargeAmps
 ```
 
-### Phoenix
+### Phoenix EM-CP-PP-ETH controller
 
 #### EVCC configuration
 
@@ -99,7 +102,35 @@ Example configuration:
 ```yaml
 chargers:
 - name: phoenix
-  uri: 192.168.0.4
+  type: phoenix-emcp
+  uri: 192.168.0.4:23
+  id: 255
+```
+
+### Phoenix EV-CC-AC1-M controller
+
+#### EVCC configuration
+
+Example ModBus configuration if meter is directly connected:
+
+```yaml
+chargers:
+- name: phoenix
+  type: phoenix-evcc
+  id: 1
+  device: /dev/ttyUSB0
+  baudrate: 9600
+  comset: "8N1"
+```
+
+Example ModBus configuration if meter is connected using RS485<->Ethernet adapter:
+
+```yaml
+chargers:
+- name: phoenix
+  type: phoenix-evcc
+  id: 1
+  uri: 192.168.0.4:23
 ```
 
 ### SimpleEVSE Modbus
@@ -111,6 +142,7 @@ Example configuration:
 ```yaml
 chargers:
 - name: simpleevse
+  type: simpleevse
   id: 1
 ```
 
@@ -123,6 +155,7 @@ Example configuration:
 ```yaml
 chargers:
 - name: evsewifi
+  type: evsewifi
   uri: 192.168.0.4
 ```
 
@@ -135,6 +168,7 @@ Example configuration:
 ```yaml
 chargers:
 - name: nrgkick
+  type: nrgkick
   uri: 192.168.0.4
 ```
 
@@ -146,7 +180,8 @@ Example configuration:
 
 ```yaml
 chargers:
-- name: go-e
+- name: go
+  type: go-e
   uri: 192.168.0.4
 ```
 
@@ -163,6 +198,7 @@ Example configuration:
 ```yaml
 chargers:
 - name: keba
+  type: keba
   uri: 192.168.0.4
 ```
 
@@ -175,6 +211,7 @@ Example configuration:
 ```yaml
 chargers:
 - name: mcc
+  type: mcc
   uri: 192.168.0.4
   password: homeuserpassword
 ```
