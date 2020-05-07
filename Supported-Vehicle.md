@@ -62,6 +62,6 @@ vehicle:
   clientsecret: # client secret
   email: # your email address used on Tesla website
   password: # your password used on Tesla website password
-  vin: 5YJ3E7EB8KF200887
+  vin: # the VIN of you car (can be obtained from Tesla website)
   cache: 5m
 ```
