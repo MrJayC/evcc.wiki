@@ -6,6 +6,7 @@ This is a list of the currently known supported EV manufacturers. This helps EVC
 
 - [Audi](#Audi)
 - [BMW](#BMW)
+- [Tesla](#Tesla)
 
 ## Device specific setup
 
@@ -41,5 +42,26 @@ vehicle:
   user: # user
   password: # password
   vin: WBMW...
+  cache: 5m
+```
+
+### Tesla
+
+The client keys can be obtained here: [https://pastebin.com/pS7Z6yyP](https://pastebin.com/pS7Z6yyP)
+
+#### EVCC configuration
+
+Example configuration:
+
+```yaml
+vehicle:
+- name: tesla
+  type: tesla
+  title: Model 3
+  clientid: # client id
+  clientsecret: # client secret
+  email: # your email address used on Tesla website
+  password: # your password used on Tesla website password
+  vin: 5YJ3E7EB8KF200887
   cache: 5m
 ```
