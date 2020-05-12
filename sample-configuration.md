@@ -2,7 +2,7 @@
 Save your configuration as evcc.yaml.
 ## Simple configuration with vzlogger as meters, evse-wifi as charger for Audi
 
-All meter channels are read from vzlogger (vokszahler). aggtime in vzlogger must be less than configured intervall. Import and Exportport in grid meter is read in two different chnnels which must be comibined with calc plugin.
+All meter channels are read from vzlogger (vokszahler). aggtime in vzlogger must be less than configured intervall. Import and Exportport in grid meter is read in two different chnnels which must be comibined with calc plugin. No external logging, beside power meter in volkszaehler, is used.
 
 ```yaml
 uri: 0.0.0.0:7070 # uri for ui
