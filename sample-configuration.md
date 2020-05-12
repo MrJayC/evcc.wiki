@@ -70,3 +70,5 @@ loadpoints:
   maxcurrent: 16 # maximum charge current (default 16A)
   phases: 1 # ev phases (default 3)
 ```
+
+ I use Loxone to set charging mode (min + pv or pv), depending on weekday.
