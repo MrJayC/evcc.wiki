@@ -22,7 +22,7 @@ Optional:
 ## Getting started
 
 - Install EVCC either [manually](install-manually) or via [Docker](install-via-docker)
-- [Create and edit the EVCC configuration](configure-manually) to tell EVCC about your setup and how to access it
+- [Create and edit the EVCC configuration](configure-manually) to tell EVCC about your setup and how to access it. Use a [sample configuration](sample-configuration) of EVCC users for a starting point. 
 - Open a web browser and access EVCC to start charging
 
 We setup a Slack Workspace where you can chat with other users and developers: [Join](https://join.slack.com/t/evccgroup/shared_invite/zt-dwrjvn3p-45tR~StFP82aoNDTU1Ofsg)
