@@ -69,4 +69,4 @@ loadpoints:
   guardduration: 20s # switch charger contactor not more often than this (default 10m)
   maxcurrent: 16 # maximum charge current (default 16A)
   phases: 1 # ev phases (default 3)
-´´´
+```
