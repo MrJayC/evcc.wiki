@@ -10,19 +10,16 @@ EVCC runs on a computer connected to your local network and with access to the s
 
 To run EVCC you must have:
 
-- a [supported Wallbox](supported-wallbox)
-- a [supported power meter](supported-power-meter) as a Grid meter, or a [supported PV inverter](supported-pv-inverter), or [supported power meter](supported-power-meter) that measures the generated energy by the PV installation. 
-- optionally: a [supported Battery inverter](supported-battery-inverter)
-- a [supported computer](computer-requirements) running EVCC
+- a supported [wallbox](2.-wallbox)
+- a supported [power meter](3.-power-meter) as a Grid meter, or a supported [PV inverter](4.-pv-inverter), or supported [power meter](3.-power-meter) that measures the generated energy by the PV installation.
+- optionally: a supported [Battery inverter](5.-battery-inverter)
+- a supported [computer](2.-computer-requirements) running EVCC
 
 Optional:
 
-- a [supported Vehicle](supported-vehicle) to get the cars battery current state of charge
+- a supported [Vehicle](6.-vehicle) to get the cars battery current state of charge
 
-## Getting started
-
-- Install EVCC either [manually](install-manually) or via [Docker](install-via-docker)
-- [Create and edit the EVCC configuration](configure-manually) to tell EVCC about your setup and how to access it. Use a [sample configuration](sample-configuration) of EVCC users for a starting point. 
-- Open a web browser and access EVCC to start charging
 
 We setup a Slack Workspace where you can chat with other users and developers: [Join](https://join.slack.com/t/evccgroup/shared_invite/zt-dwrjvn3p-45tR~StFP82aoNDTU1Ofsg)
+
+See [getting started](1.-getting-started) for first steps.
