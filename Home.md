@@ -20,6 +20,6 @@ Optional:
 - a supported [Vehicle](6.-vehicle) to get the cars battery current state of charge
 
 
-We setup a Slack Workspace where you can chat with other users and developers: [Join](https://join.slack.com/t/evccgroup/shared_invite/zt-dwrjvn3p-45tR~StFP82aoNDTU1Ofsg)
+We setup a Slack Workspace where you can chat with other users and developers: [Join](https://join.slack.com/t/evccgroup/shared_invite/zt-fw52e6lt-tdazCp1LPdPlYuKz3PvTAw)
 
 See [getting started](1.-getting-started) for first steps.
