@@ -42,7 +42,7 @@ Welche Wallbox hast du? Hersteller und genauer Modell sind hier natürlich wicht
 Jetzt fragst du dich vielleicht "Und was ist mit meinem Auto"? Dann sagen wir (noch) "aber du hast doch gar kein Auto."
 Nein, spaß beiseite, zum Einsteig und für die Basiskonfiguration, und um sich erstmal grundlegend mit evcc zu beschäfitgen reichen die oben erwähnten Baustein oder Komponenten aus. Die Konfiguration eines eAutos kommt, wie auch die eines Heimspeichers, zu einem späteren Zeitpunkt.
 
-## 2. Zielplattform auswählen
+## 2. Grundinstallation durchführen
 
 Jetzt weißt du, welche Komponnenten bei dir zuhause vorhanden sind. Eine haben wir noch vergessen: Die sogenannte Zielplattform, also die "Komponente", auf der evcc zukünftig 24 Stunden am Tag an 365 Tagen im Jahr laufen soll.
 Folgende Zielplattformen werden für evcc unterstützt:
