@@ -9,8 +9,9 @@ Evcc lebt von der freiwilligen und kosenlosen Mitarbeit vieler. Programmierer, T
 
 So, und nun gleich mal ein Hinweis der Mitwirkenden des Projekts:
 Bitte bedenke, dass der aktuelle Stand von evcc nocht nicht fertig und bgesclossen ist und dass es sich um ein nicht-kommerzielles Projekt mit einem Support rund um die Uhr handelt. die Gemeinschaft wird versuchen, dass auch du evcc nutzen kannst und somit die Sonnenenergie optimal nutzen kannst. Ohne Gedult und das Befolgen der Anleitung wird es jedoch selten etwas.
-Das heißt, du wirst auch etwas tun dürfen und ggf. Hausaufgaben zu erledigen haben, aber keine Sorge, die Anleitung wird dich durch alles führen:
-Stand heute bestehen die Aufgaben, um evcc ans Laufen zu bekommmen aus einigen Schritten die du aurcharbeiten musst. Ist dies für dich zu kompliziert oder setzt auf Kenntnissen auf, die du (noch) nicht hast, gibt es zwei Optionen: 1) Du folgst der Hinweisen in den jeweiligen Teilen und lernst etwas neues hinzu oder 2) du wartest, bis evcc so ausgereift und "fertig" ist, wie du es dir erhoffst.
+Das heißt, du wirst auch etwas tun dürfen und ggf. Hausaufgaben zu erledigen haben. Aber keine Sorge, die Anleitung wird dich durch alles führen:
+Stand heute bestehen die Aufgaben, um evcc ans Laufen zu bekommmen aus einigen manuellen Schritten die du daurcharbeiten musst.
+Ist dies für dich zu kompliziert oder wird auf Kenntnissen aufgesetzt, die du (noch) nicht hast, gibt es zwei Optionen: 1) Du folgst der Hinweisen in den jeweiligen Abschnitten und lernst etwas neues hinzu oder 2) du wartest, bis evcc so ausgereift und "fertig" ist, wie du es dir erhoffst.
 
 ### Zeig mal her, was für evcc alles zu tun ist
 
@@ -18,11 +19,12 @@ Du bist noch dabei? Prima, dann zeigen wir dir, wie wir uns eine Inbetriebnahme 
 
 ![](https://user-images.githubusercontent.com/17777937/115767317-49ecfa80-a3a9-11eb-9311-6c6a941422fd.png) 
 
-Es sind also insgesamt 7 (!) Schritte durch die wir dich nun führen möchten.
+Es sind somit insgesamt 7 (!) Schritte durch die wir dich nun führen möchten.
 
 ## 1. Anlagenkonfiguration ermitteln
 
-Jetzt bist du erstmal am Zuge! Um evcc zu nutzen, verschaffe dir einen Überblick über deine individuelle Anlge zuhause. Schaue dir dazu das folgende Diagramm an und ordne deine Komponenten und Fahrzeuge zu. Vielleicht hilft dir hierbei sogar ein Blatt Papier und Bleistift?
+Jetzt bist du erstmal am Zug!
+Um evcc zu nutzen, verschaffe dir einen Überblick über deine individuelle Anlge zuhause. Schaue dir dazu das folgende Diagramm an und ordne deine Komponenten und Fahrzeuge zu. Vielleicht hilft dir hierbei sogar ein Blatt Papier und Bleistift?
 
 ![](https://evcc.io/img/evcc-schema.svg) 
 
@@ -39,8 +41,8 @@ evcc benötigt die folgenden zwei Messstellen:
 
 Welche Wallbox hast du? Hersteller und genauer Modell sind hier natürlich wichtig.
 
-Jetzt fragst du dich vielleicht "Und was ist mit meinem Auto"? Dann sagen wir (noch) "aber du hast doch gar kein Auto."
-Nein, spaß beiseite, zum Einsteig und für die Basiskonfiguration, und um sich erstmal grundlegend mit evcc zu beschäfitgen reichen die oben erwähnten Baustein oder Komponenten aus. Die Konfiguration eines eAutos kommt, wie auch die eines Heimspeichers, zu einem späteren Zeitpunkt.
+Jetzt fragst du dich vielleicht "Und was ist mit meinem Auto"? Dann sagen wir "aber du hast doch gar kein Auto."
+Nein, Spaß beiseite, zum Einsteig und für die Basiskonfiguration, und um sich erstmal grundlegend mit evcc zu beschäfitgen reichen die oben erwähnten Baustein oder Komponenten aus. Die Konfiguration eines eAutos kommt, wie auch die eines Heimspeichers, zu einem späteren Zeitpunkt.
 
 ## 2. Grundinstallation durchführen
 
@@ -49,7 +51,7 @@ Folgende Zielplattformen werden für evcc unterstützt:
 - hier muss eine kleine erkärung zu den Vor-/Nachteilen mit her!
 - 
 - 
-Wähle nun eine für dich geeignete aus und folgde diesen Link:
+Wähle nun eine für dich geeignete Grundinstallation aus und folge den weiterführenden Links:
 - 
 - 
 -
