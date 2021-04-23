@@ -31,13 +31,13 @@ Um evcc zu nutzen, verschaffe dir einen Überblick über deine individuelle Anlg
 Weißt du auch, wie die Komponenten untereinander kommunizieren oder verbunden sind?
 Hast du die ggf. notwendigen Zugangsdaten, um deren Konfiguration zu prüfen oder anzupassen? Nein, dann los, wende dich an deinen Solateur!
 
-### Messstellen (evcc-Sprech: meter)
+### Messstellen (evcc-Begriff: *meter*)
 
 evcc benötigt die folgenden zwei Messstellen:
 - PV-Anlagen-Messstelle: Damit evcc ermitteln kann, wie viel Strom gerade von der Sonne bei dir ankommt.
 - Netzübergabe-Messstelle (grid meter): Damit evcc weiß, wie viel Überschuss gerade vorhanden ist, um dann deine Hausbatterie oder dein Auto optimal zu laden.
 
-### Wallbox (evcc-Sprech: charger)
+### Wallbox (evcc-Begriff: *charger*)
 
 Welche Wallbox hast du? Hersteller und genauer Modell sind hier natürlich wichtig.
 
