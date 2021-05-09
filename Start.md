@@ -35,7 +35,8 @@ Hast du die ggf. notwendigen Zugangsdaten, um deren Konfiguration zu prüfen ode
 
 evcc benötigt die folgenden zwei Messstellen:
 - PV-Anlagen-Messstelle: Damit evcc ermitteln kann, wie viel Strom gerade von der Sonne bei dir ankommt.
-- Netzübergabe-Messstelle (grid meter): Damit evcc weiß, wie viel Überschuss gerade vorhanden ist, um dann deine Hausbatterie oder dein Auto optimal zu laden.
+- Netzübergabe-Messstelle (*grid meter*): Damit evcc weiß, wie viel Überschuss gerade vorhanden ist, um dann deine Hausbatterie oder dein Auto optimal zu laden.
+Durch evcc unterstützte Messstellen sind [hier](https://github.com/andig/evcc#meter) aufgelistet.
 
 ### Wallbox (evcc-Begriff: *charger*)
 
@@ -43,15 +44,21 @@ Welche Wallbox hast du? Hersteller und genauer Modell sind hier natürlich wicht
 
 Jetzt fragst du dich vielleicht "Und was ist mit meinem Auto"? Dann sagen wir "aber du hast doch gar kein Auto."
 Nein, Spaß beiseite, zum Einsteig und für die Basiskonfiguration, und um sich erstmal grundlegend mit evcc zu beschäfitgen reichen die oben erwähnten Baustein oder Komponenten aus. Die Konfiguration eines eAutos kommt, wie auch die eines Heimspeichers, zu einem späteren Zeitpunkt.
+Durch evcc unterstützte Lademöglichkeiten sind [hier](https://github.com/andig/evcc#charger) aufgelistet.
 
 ## 2. Grundinstallation durchführen
 
 Jetzt weißt du, welche Komponnenten bei dir zuhause vorhanden sind. Eine haben wir noch vergessen: Die sogenannte Zielplattform, also die "Komponente", auf der evcc zukünftig 24 Stunden am Tag an 365 Tagen im Jahr laufen soll.
-Folgende Zielplattformen werden für evcc unterstützt:
-- hier muss eine kleine erkärung zu den Vor-/Nachteilen mit her!
-- 
-- 
-Wähle nun eine für dich geeignete Grundinstallation aus und folge den weiterführenden Links:
-- 
-- 
--
+Folgende Zielplattformen werden für evcc bereits bereitgestellt und du musst keine Version selbst erstellen:
+- Linux (x86 64 Bit und ARM 32 und 64 Bit; hierzu zählen auch Raspberry Pi)
+- Windows (x86 64 Bit und ARM 32 Bit)
+- macOS (x86 64 Bit und Apple Silicon M1)
+- Docker (Container für diverse Plattformen)
+
+>Bitte beachte, dass du die folgende Grundinstallation durchführen musst, um ggf. notwendige Anfragen über die [Support-Plattform](https://github.com/andig/evcc/discussions) stellen zu können.
+
+Wähle nun eine für dich geeignete Komponente deiner Grundinstallation aus und folge den weiterführenden Links:
+- [Linux](linux.md)
+- [Windows](windows.md)
+- [macOS](macos.md)
+- [Docker](docker.md)
