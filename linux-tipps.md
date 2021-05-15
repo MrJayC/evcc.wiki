@@ -40,3 +40,5 @@ Hier am Beispiel für die Überprüfung der *meter* Konfiguration:
 `evcc meter -l debug`  
 oder  
 `evcc meter -l trace`
+### Passwörter mit Sonderzeichen *#* in der YAML-Datei angeben
+Kommt in einem der eigenen Passwörter das Nummernzeichen *#* vor, muss das Passwort in einfachen Hochkommata angegeben werden, da ansonsten das *#*-Zeichen als Kommentarzeichen interpretiert wird.
